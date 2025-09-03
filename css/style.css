@@ -1,0 +1,15 @@
+.main{
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+    background-image: url("../img/istockphoto-814423752-612x612.jpg");
+    background-size: cover;
+    position: relative;
+
+}
+
+.overlay{
+    height: 200px;
+    width: 200px;
+    background-color: gray;
+}
